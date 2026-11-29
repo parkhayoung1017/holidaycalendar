@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-10-30",
-    "totalHolidays": 0,
-    "countriesCount": 0,
-    "countries": [],
-    "timestamp": "2026-10-30T05:19:23.426Z",
-    "success": true
-  },
-  {
     "date": "2026-10-31",
     "totalHolidays": 6,
     "countriesCount": 6,
@@ -366,6 +358,14 @@
       "🇵🇦 Panama"
     ],
     "timestamp": "2026-11-28T07:18:29.114Z",
+    "success": true
+  },
+  {
+    "date": "2026-11-29",
+    "totalHolidays": 0,
+    "countriesCount": 0,
+    "countries": [],
+    "timestamp": "2026-11-29T06:51:50.841Z",
     "success": true
   }
 ]
