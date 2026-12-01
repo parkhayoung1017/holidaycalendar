@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-01",
-    "totalHolidays": 31,
-    "countriesCount": 31,
-    "countries": [
-      "🇦🇩 Andorra",
-      "🇦🇹 Austria",
-      "🇧🇪 Belgium",
-      "🇧🇯 Benin",
-      "🇨🇬 Republic of the Congo",
-      "🇨🇭 Switzerland",
-      "🇨🇱 Chile",
-      "🇩🇪 Germany",
-      "🇪🇸 Spain",
-      "🇫🇷 France",
-      "🇬🇦 Gabon",
-      "🇬🇹 Guatemala",
-      "🇭🇷 Croatia",
-      "🇭🇹 Haiti",
-      "🇭🇺 Hungary",
-      "🇮🇹 Italy",
-      "🇱🇮 Liechtenstein",
-      "🇱🇹 Lithuania",
-      "🇱🇺 Luxembourg",
-      "🇲🇪 Montenegro",
-      "🇲🇬 Madagascar",
-      "🇳🇬 Nigeria",
-      "🇵🇪 Peru",
-      "🇵🇭 Philippines",
-      "🇵🇱 Poland",
-      "🇵🇹 Portugal",
-      "🇸🇮 Slovenia",
-      "🇸🇰 Slovakia",
-      "🇸🇲 San Marino",
-      "🇻🇦 Vatican City",
-      "🇻🇪 Venezuela"
-    ],
-    "timestamp": "2026-11-01T05:33:04.952Z",
-    "success": true
-  },
-  {
     "date": "2026-11-02",
     "totalHolidays": 12,
     "countriesCount": 12,
@@ -367,6 +327,18 @@
       "🇷🇴 Romania"
     ],
     "timestamp": "2026-11-30T07:36:18.459Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-01",
+    "totalHolidays": 3,
+    "countriesCount": 3,
+    "countries": [
+      "🇨🇷 Costa Rica",
+      "🇵🇹 Portugal",
+      "🇷🇴 Romania"
+    ],
+    "timestamp": "2026-12-01T15:29:10.264Z",
     "success": true
   }
 ]
