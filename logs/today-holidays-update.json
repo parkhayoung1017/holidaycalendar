@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "totalHolidays": 12,
-    "countriesCount": 12,
-    "countries": [
-      "🇧🇴 Bolivia",
-      "🇧🇷 Brazil",
-      "🇨🇴 Colombia",
-      "🇪🇨 Ecuador",
-      "🇭🇹 Haiti",
-      "🇱🇹 Lithuania",
-      "🇲🇨 Monaco",
-      "🇳🇿 New Zealand",
-      "🇸🇲 San Marino",
-      "🇸🇻 El Salvador",
-      "🇺🇾 Uruguay",
-      "🇻🇪 Venezuela"
-    ],
-    "timestamp": "2026-11-02T05:30:32.879Z",
-    "success": true
-  },
-  {
     "date": "2026-11-03",
     "totalHolidays": 4,
     "countriesCount": 4,
@@ -339,6 +318,14 @@
       "🇷🇴 Romania"
     ],
     "timestamp": "2026-12-01T15:29:10.264Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-02",
+    "totalHolidays": 0,
+    "countriesCount": 0,
+    "countries": [],
+    "timestamp": "2026-12-02T21:06:06.016Z",
     "success": true
   }
 ]
