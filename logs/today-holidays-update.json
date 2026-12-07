@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "totalHolidays": 2,
-    "countriesCount": 2,
-    "countries": [
-      "🇧🇾 Belarus",
-      "🇸🇻 El Salvador"
-    ],
-    "timestamp": "2026-11-07T05:33:27.197Z",
-    "success": true
-  },
-  {
     "date": "2026-11-08",
     "totalHolidays": 1,
     "countriesCount": 1,
@@ -310,6 +299,14 @@
       "🇫🇮 Finland"
     ],
     "timestamp": "2026-12-06T06:56:36.242Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-07",
+    "totalHolidays": 0,
+    "countriesCount": 0,
+    "countries": [],
+    "timestamp": "2026-12-07T07:30:47.167Z",
     "success": true
   }
 ]
