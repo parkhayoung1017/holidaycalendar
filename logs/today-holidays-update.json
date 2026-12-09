@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-09",
-    "totalHolidays": 2,
-    "countriesCount": 2,
-    "countries": [
-      "🇸🇬 Singapore",
-      "🇸🇻 El Salvador"
-    ],
-    "timestamp": "2026-11-09T05:45:10.518Z",
-    "success": true
-  },
-  {
     "date": "2026-11-10",
     "totalHolidays": 2,
     "countriesCount": 2,
@@ -328,6 +317,14 @@
       "🇻🇪 Venezuela"
     ],
     "timestamp": "2026-12-08T10:36:44.561Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-09",
+    "totalHolidays": 0,
+    "countriesCount": 0,
+    "countries": [],
+    "timestamp": "2026-12-09T10:48:05.899Z",
     "success": true
   }
 ]
