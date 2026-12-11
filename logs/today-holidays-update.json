@@ -1,22 +1,5 @@
 [
   {
-    "date": "2026-11-11",
-    "totalHolidays": 9,
-    "countriesCount": 8,
-    "countries": [
-      "🇨🇦 Canada",
-      "🇧🇪 Belgium",
-      "🇫🇷 France",
-      "🇵🇱 Poland",
-      "🇵🇷 Puerto Rico",
-      "🇷🇸 Serbia",
-      "🇸🇻 El Salvador",
-      "🇺🇸 United States"
-    ],
-    "timestamp": "2026-11-11T05:42:21.099Z",
-    "success": true
-  },
-  {
     "date": "2026-11-12",
     "totalHolidays": 1,
     "countriesCount": 1,
@@ -324,6 +307,14 @@
       "🇳🇦 Namibia"
     ],
     "timestamp": "2026-12-10T14:00:29.196Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-11",
+    "totalHolidays": 0,
+    "countriesCount": 0,
+    "countries": [],
+    "timestamp": "2026-12-11T14:36:28.794Z",
     "success": true
   }
 ]
