@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "totalHolidays": 2,
-    "countriesCount": 2,
-    "countries": [
-      "🇳🇿 New Zealand",
-      "🇸🇻 El Salvador"
-    ],
-    "timestamp": "2026-11-13T06:05:21.794Z",
-    "success": true
-  },
-  {
     "date": "2026-11-14",
     "totalHolidays": 0,
     "countriesCount": 0,
@@ -313,6 +302,16 @@
     "countriesCount": 0,
     "countries": [],
     "timestamp": "2026-12-12T14:25:56.569Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-13",
+    "totalHolidays": 1,
+    "countriesCount": 1,
+    "countries": [
+      "🇲🇹 Malta"
+    ],
+    "timestamp": "2026-12-13T12:54:07.419Z",
     "success": true
   }
 ]
