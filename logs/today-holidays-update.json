@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "totalHolidays": 0,
-    "countriesCount": 0,
-    "countries": [],
-    "timestamp": "2026-11-14T05:52:47.436Z",
-    "success": true
-  },
-  {
     "date": "2026-11-15",
     "totalHolidays": 1,
     "countriesCount": 1,
@@ -312,6 +304,14 @@
       "🇲🇹 Malta"
     ],
     "timestamp": "2026-12-13T12:54:07.419Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-14",
+    "totalHolidays": 0,
+    "countriesCount": 0,
+    "countries": [],
+    "timestamp": "2026-12-14T13:31:46.901Z",
     "success": true
   }
 ]
