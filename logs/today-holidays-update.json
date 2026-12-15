@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "totalHolidays": 1,
-    "countriesCount": 1,
-    "countries": [
-      "🇧🇷 Brazil"
-    ],
-    "timestamp": "2026-11-15T05:54:02.512Z",
-    "success": true
-  },
-  {
     "date": "2026-11-16",
     "totalHolidays": 2,
     "countriesCount": 2,
@@ -312,6 +302,14 @@
     "countriesCount": 0,
     "countries": [],
     "timestamp": "2026-12-14T13:31:46.901Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-15",
+    "totalHolidays": 0,
+    "countriesCount": 0,
+    "countries": [],
+    "timestamp": "2026-12-15T19:12:11.994Z",
     "success": true
   }
 ]
