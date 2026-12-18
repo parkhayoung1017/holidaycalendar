@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "totalHolidays": 2,
-    "countriesCount": 2,
-    "countries": [
-      "🇨🇿 Czech Republic",
-      "🇸🇰 Slovakia"
-    ],
-    "timestamp": "2026-11-17T07:30:35.290Z",
-    "success": true
-  },
-  {
     "date": "2026-11-18",
     "totalHolidays": 5,
     "countriesCount": 5,
@@ -320,6 +309,16 @@
       "🇹🇳 Tunisia"
     ],
     "timestamp": "2026-12-17T05:27:02.299Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-18",
+    "totalHolidays": 1,
+    "countriesCount": 1,
+    "countries": [
+      "🇳🇪 Niger"
+    ],
+    "timestamp": "2026-12-18T04:52:24.745Z",
     "success": true
   }
 ]
