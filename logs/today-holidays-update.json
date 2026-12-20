@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "totalHolidays": 3,
-    "countriesCount": 3,
-    "countries": [
-      "🇧🇿 Belize",
-      "🇲🇨 Monaco",
-      "🇵🇷 Puerto Rico"
-    ],
-    "timestamp": "2026-11-19T06:55:37.015Z",
-    "success": true
-  },
-  {
     "date": "2026-11-20",
     "totalHolidays": 1,
     "countriesCount": 1,
@@ -313,6 +301,14 @@
     "countriesCount": 0,
     "countries": [],
     "timestamp": "2026-12-19T04:43:59.535Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-20",
+    "totalHolidays": 0,
+    "countriesCount": 0,
+    "countries": [],
+    "timestamp": "2026-12-20T04:32:44.009Z",
     "success": true
   }
 ]
