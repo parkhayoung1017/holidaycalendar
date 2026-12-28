@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "totalHolidays": 0,
-    "countriesCount": 0,
-    "countries": [],
-    "timestamp": "2026-11-27T07:50:04.741Z",
-    "success": true
-  },
-  {
     "date": "2026-11-28",
     "totalHolidays": 2,
     "countriesCount": 2,
@@ -475,6 +467,21 @@
     "countriesCount": 0,
     "countries": [],
     "timestamp": "2026-12-27T05:14:39.970Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-28",
+    "totalHolidays": 6,
+    "countriesCount": 6,
+    "countries": [
+      "🇦🇺 Australia",
+      "🇧🇿 Belize",
+      "🇬🇧 United Kingdom",
+      "🇮🇲 Isle of Man",
+      "🇳🇬 Nigeria",
+      "🇳🇿 New Zealand"
+    ],
+    "timestamp": "2026-12-28T05:45:08.162Z",
     "success": true
   }
 ]
