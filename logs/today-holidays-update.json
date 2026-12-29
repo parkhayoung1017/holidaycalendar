@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "totalHolidays": 2,
-    "countriesCount": 2,
-    "countries": [
-      "🇨🇬 Republic of the Congo",
-      "🇵🇦 Panama"
-    ],
-    "timestamp": "2026-11-28T07:18:29.114Z",
-    "success": true
-  },
-  {
     "date": "2026-11-29",
     "totalHolidays": 0,
     "countriesCount": 0,
@@ -482,6 +471,16 @@
       "🇳🇿 New Zealand"
     ],
     "timestamp": "2026-12-28T05:45:08.162Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-29",
+    "totalHolidays": 1,
+    "countriesCount": 1,
+    "countries": [
+      "🇲🇳 Mongolia"
+    ],
+    "timestamp": "2026-12-29T06:44:47.262Z",
     "success": true
   }
 ]
