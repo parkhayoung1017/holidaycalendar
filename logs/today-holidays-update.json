@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "totalHolidays": 0,
-    "countriesCount": 0,
-    "countries": [],
-    "timestamp": "2026-11-29T06:51:50.841Z",
-    "success": true
-  },
-  {
     "date": "2026-11-30",
     "totalHolidays": 9,
     "countriesCount": 7,
@@ -481,6 +473,16 @@
       "🇲🇳 Mongolia"
     ],
     "timestamp": "2026-12-29T06:44:47.262Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-30",
+    "totalHolidays": 1,
+    "countriesCount": 1,
+    "countries": [
+      "🇵🇭 Philippines"
+    ],
+    "timestamp": "2026-12-30T05:49:09.924Z",
     "success": true
   }
 ]
