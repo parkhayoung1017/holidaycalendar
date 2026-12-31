@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "totalHolidays": 9,
-    "countriesCount": 7,
-    "countries": [
-      "🇦🇱 Albania",
-      "🇳🇿 New Zealand",
-      "🇧🇧 Barbados",
-      "🇧🇯 Benin",
-      "🇬🇧 United Kingdom",
-      "🇵🇭 Philippines",
-      "🇷🇴 Romania"
-    ],
-    "timestamp": "2026-11-30T07:36:18.459Z",
-    "success": true
-  },
-  {
     "date": "2026-12-01",
     "totalHolidays": 3,
     "countriesCount": 3,
@@ -483,6 +467,31 @@
       "🇵🇭 Philippines"
     ],
     "timestamp": "2026-12-30T05:49:09.924Z",
+    "success": true
+  },
+  {
+    "date": "2026-12-31",
+    "totalHolidays": 16,
+    "countriesCount": 16,
+    "countries": [
+      "🇦🇲 Armenia",
+      "🇨🇭 Switzerland",
+      "🇩🇰 Denmark",
+      "🇫🇴 Faroe Islands",
+      "🇬🇱 Greenland",
+      "🇬🇹 Guatemala",
+      "🇮🇸 Iceland",
+      "🇱🇮 Liechtenstein",
+      "🇱🇻 Latvia",
+      "🇲🇸 Montserrat",
+      "🇳🇮 Nicaragua",
+      "🇵🇭 Philippines",
+      "🇸🇪 Sweden",
+      "🇸🇲 San Marino",
+      "🇸🇻 El Salvador",
+      "🇻🇪 Venezuela"
+    ],
+    "timestamp": "2026-12-31T05:51:06.322Z",
     "success": true
   }
 ]
