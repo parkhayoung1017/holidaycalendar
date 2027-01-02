@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "totalHolidays": 0,
-    "countriesCount": 0,
-    "countries": [],
-    "timestamp": "2026-12-02T21:06:06.016Z",
-    "success": true
-  },
-  {
     "date": "2026-12-04",
     "totalHolidays": 0,
     "countriesCount": 0,
@@ -603,6 +595,30 @@
       "🇿🇼 Zimbabwe"
     ],
     "timestamp": "2027-01-01T06:14:08.755Z",
+    "success": true
+  },
+  {
+    "date": "2027-01-02",
+    "totalHolidays": 15,
+    "countriesCount": 15,
+    "countries": [
+      "🇦🇲 Armenia",
+      "🇧🇦 Bosnia and Herzegovina",
+      "🇧🇾 Belarus",
+      "🇨🇭 Switzerland",
+      "🇨🇺 Cuba",
+      "🇬🇧 United Kingdom",
+      "🇬🇪 Georgia",
+      "🇭🇹 Haiti",
+      "🇰🇿 Kazakhstan",
+      "🇱🇮 Liechtenstein",
+      "🇲🇪 Montenegro",
+      "🇷🇴 Romania",
+      "🇷🇸 Serbia",
+      "🇷🇺 Russia",
+      "🇸🇮 Slovenia"
+    ],
+    "timestamp": "2027-01-02T05:40:55.015Z",
     "success": true
   }
 ]
